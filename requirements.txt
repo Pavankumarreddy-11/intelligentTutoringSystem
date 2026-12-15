@@ -1,0 +1,4 @@
+streamlit>=1.32
+owlready2>=0.46
+pandas>=2.0
+plotly>=5.18
